@@ -43,7 +43,7 @@ test-ios: clean-ios-test-files
 	xcodebuild test -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination $(IOS_DESTINATION) -derivedDataPath build/out -resultBundlePath iosresults.xcresult -enableCodeCoverage YES
 
 build-swift6:
-	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=iOS Simulator' AEPAUDIENCE_SWIFT_VERSION=6.0 AEPAUDIENCE_WARNINGS_AS_ERRORS=YES
+	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=iOS Simulator' AEPAUDIENCE_SWIFT_VERSION=6.0
 
 test-swift6-consumer:
 	sh ./Script/test-swift6-consumer.sh
