@@ -14,7 +14,7 @@ TEST_DERIVED_DATA ?= build/out
 # They are linked with "Do Not Embed", so AEPAudience.xcframework only references them through @rpath.
 AEPCORE_VERSION ?= 5.13.0
 DEPS_DIR = .deps
-DEPS_XCFRAMEWORKS = AEPCore AEPServices AEPRulesEngine AEPIdentity
+DEPS_XCFRAMEWORKS = AEPCore AEPServices AEPRulesEngine
 DEPS_RELEASE_URL = https://github.com/adobe/aepsdk-core-ios/releases/download/$(AEPCORE_VERSION)
 
 CURR_DIR := ${CURDIR}

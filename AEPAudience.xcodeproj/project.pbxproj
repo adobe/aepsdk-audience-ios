@@ -14,7 +14,6 @@
 		2EBEE7A22526763200880E72 /* Audience.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7A12526763200880E72 /* Audience.swift */; };
 		2EBEE7BB2527C89E00880E72 /* AudienceConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7BA2527C89E00880E72 /* AudienceConstants.swift */; };
 		2EBEE7BF252806B700880E72 /* Audience+PublicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7BE252806B700880E72 /* Audience+PublicAPI.swift */; };
-		50DCE988C5C49876F38DCC90 /* AEPIdentity.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9F0AB9ABBC6947BBDD6E4EA /* AEPIdentity.xcframework */; };
 		9003D12F2DB776325DB529E3 /* AEPRulesEngine.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E13DC4DE4ADB378CA571B8CE /* AEPRulesEngine.xcframework */; };
 		91CD5A40BDAFA2B6A807B3F2 /* AEPCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5C3342A08D743DB2F7B553F4 /* AEPCore.xcframework */; };
 		ACED0E3725C37E4200374DDF /* AudienceMigrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACED0E1025C3505E00374DDF /* AudienceMigrator.swift */; };
@@ -47,7 +46,6 @@
 		D6733E98253A1C8200AE65A9 /* AudienceHitResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceHitResponse.swift; sourceTree = "<group>"; };
 		D6733ECB253E3A2600AE65A9 /* AudienceStuffObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceStuffObject.swift; sourceTree = "<group>"; };
 		E13DC4DE4ADB378CA571B8CE /* AEPRulesEngine.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPRulesEngine.xcframework; path = .deps/AEPRulesEngine.xcframework; sourceTree = "<group>"; };
-		F9F0AB9ABBC6947BBDD6E4EA /* AEPIdentity.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPIdentity.xcframework; path = .deps/AEPIdentity.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,7 +56,6 @@
 				91CD5A40BDAFA2B6A807B3F2 /* AEPCore.xcframework in Frameworks */,
 				2897BB74EC95E8AF5CF6234F /* AEPServices.xcframework in Frameworks */,
 				9003D12F2DB776325DB529E3 /* AEPRulesEngine.xcframework in Frameworks */,
-				50DCE988C5C49876F38DCC90 /* AEPIdentity.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -127,7 +124,6 @@
 				5C3342A08D743DB2F7B553F4 /* AEPCore.xcframework */,
 				67101AC1435DA30A7B6D399D /* AEPServices.xcframework */,
 				E13DC4DE4ADB378CA571B8CE /* AEPRulesEngine.xcframework */,
-				F9F0AB9ABBC6947BBDD6E4EA /* AEPIdentity.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
