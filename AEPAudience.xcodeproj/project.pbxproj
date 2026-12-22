@@ -7,124 +7,47 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2897BB74EC95E8AF5CF6234F /* AEPServices.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 67101AC1435DA30A7B6D399D /* AEPServices.xcframework */; };
 		2E45B6AE2534FB98003D3534 /* AudienceHit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E45B6AD2534FB98003D3534 /* AudienceHit.swift */; };
 		2E45B6B225350D9E003D3534 /* AudienceHitProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E45B6B125350D9E003D3534 /* AudienceHitProcessor.swift */; };
-		2E45B6B625379FA7003D3534 /* AudienceHitProcessorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E45B6B525379FA7003D3534 /* AudienceHitProcessorTests.swift */; };
-		2E45B6BA2537A071003D3534 /* MockNetworking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E45B6B92537A071003D3534 /* MockNetworking.swift */; };
 		2EBEE7962525A47800880E72 /* AEPAudience.h in Headers */ = {isa = PBXBuildFile; fileRef = 2EBEE7922525A47800880E72 /* AEPAudience.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2EBEE7A22526763200880E72 /* Audience.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7A12526763200880E72 /* Audience.swift */; };
 		2EBEE7BB2527C89E00880E72 /* AudienceConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7BA2527C89E00880E72 /* AudienceConstants.swift */; };
 		2EBEE7BF252806B700880E72 /* Audience+PublicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7BE252806B700880E72 /* Audience+PublicAPI.swift */; };
-		2EBEE7C325282CD300880E72 /* AudienceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7C225282CD300880E72 /* AudienceTests.swift */; };
-		2EBEE7C825282EC000880E72 /* TestableExtensionRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBEE7C725282EC000880E72 /* TestableExtensionRuntime.swift */; };
-		92D9D4B62BA4F5AC0005BCEF /* AEPAudience.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2EBEE7702525A35400880E72 /* AEPAudience.framework */; };
-		92D9D4B72BA4F5AC0005BCEF /* AEPAudience.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 2EBEE7702525A35400880E72 /* AEPAudience.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		ACED0E3025C378E400374DDF /* MockDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACED0E2F25C378E400374DDF /* MockDataStore.swift */; };
+		50DCE988C5C49876F38DCC90 /* AEPIdentity.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9F0AB9ABBC6947BBDD6E4EA /* AEPIdentity.xcframework */; };
+		9003D12F2DB776325DB529E3 /* AEPRulesEngine.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E13DC4DE4ADB378CA571B8CE /* AEPRulesEngine.xcframework */; };
+		91CD5A40BDAFA2B6A807B3F2 /* AEPCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5C3342A08D743DB2F7B553F4 /* AEPCore.xcframework */; };
 		ACED0E3725C37E4200374DDF /* AudienceMigrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACED0E1025C3505E00374DDF /* AudienceMigrator.swift */; };
-		ACED0E4325C383F300374DDF /* AudienceMigratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACED0E3B25C383E400374DDF /* AudienceMigratorTests.swift */; };
-		D65C46DF25437B4500998A2B /* MockHitQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733ECF253F3C8600AE65A9 /* MockHitQueue.swift */; };
 		D669875B256ED423002DC65E /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D669875A256ED422002DC65E /* README.md */; };
-		D66FD48A25C241130029CD02 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D66FD48925C241130029CD02 /* AppDelegate.swift */; };
-		D66FD48C25C241130029CD02 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D66FD48B25C241130029CD02 /* SceneDelegate.swift */; };
-		D66FD48E25C241130029CD02 /* AudienceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D66FD48D25C241130029CD02 /* AudienceView.swift */; };
-		D66FD49025C241160029CD02 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D66FD48F25C241160029CD02 /* Assets.xcassets */; };
-		D66FD49325C241160029CD02 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D66FD49225C241160029CD02 /* Preview Assets.xcassets */; };
-		D66FD49625C241160029CD02 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D66FD49425C241160029CD02 /* LaunchScreen.storyboard */; };
 		D6733D80252B9B8500AE65A9 /* AudienceState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733D7F252B9B8500AE65A9 /* AudienceState.swift */; };
-		D6733D87252BCCC500AE65A9 /* AudienceStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733D83252BCCB900AE65A9 /* AudienceStateTests.swift */; };
 		D6733E1F253777EC00AE65A9 /* Networking+Audience.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733E1E253777EC00AE65A9 /* Networking+Audience.swift */; };
 		D6733E862538AD1000AE65A9 /* URL+Audience.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733E282537843200AE65A9 /* URL+Audience.swift */; };
 		D6733E99253A1C8200AE65A9 /* AudienceHitResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733E98253A1C8200AE65A9 /* AudienceHitResponse.swift */; };
 		D6733ECC253E3A2700AE65A9 /* AudienceStuffObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6733ECB253E3A2600AE65A9 /* AudienceStuffObject.swift */; };
-		D6DAC37A2549CEB200BD81EB /* AudiencePublicAPITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DAC3742549CDD400BD81EB /* AudiencePublicAPITests.swift */; };
-		D6DAC3802549D1CC00BD81EB /* MockExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DAC37F2549D1CC00BD81EB /* MockExtension.swift */; };
-		D6DAC3882549FC5B00BD81EB /* URL+AudienceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DAC3872549FC5B00BD81EB /* URL+AudienceTests.swift */; };
-		D6DAC3DD2551CFB200BD81EB /* AudienceManagerFunctionalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DAC3DC2551CFB200BD81EB /* AudienceManagerFunctionalTests.swift */; };
-		D6DAC3E72553103C00BD81EB /* TestableNetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DAC3E62553103B00BD81EB /* TestableNetworkService.swift */; };
-		D6DAC44525538FA000BD81EB /* TestHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DAC43F25538F3800BD81EB /* TestHelpers.swift */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		92D9D4B82BA4F5AC0005BCEF /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 2EBEE7672525A35300880E72 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 2EBEE76F2525A35300880E72;
-			remoteInfo = AEPAudience;
-		};
-		A1B2C3D42F0A000100AA0001 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 2EBEE7672525A35300880E72 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 2EBEE76F2525A35300880E72;
-			remoteInfo = AEPAudience;
-		};
-		D6CD89EF25C25FD800C9543A /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 2EBEE7672525A35300880E72 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 2EBEE76F2525A35300880E72;
-			remoteInfo = AEPAudience;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		92D9D4BA2BA4F5AD0005BCEF /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				92D9D4B72BA4F5AC0005BCEF /* AEPAudience.framework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		2E0B4C04252BA10800ABBE57 /* AEPCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AEPCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		2E45B6AD2534FB98003D3534 /* AudienceHit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceHit.swift; sourceTree = "<group>"; };
 		2E45B6B125350D9E003D3534 /* AudienceHitProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceHitProcessor.swift; sourceTree = "<group>"; };
-		2E45B6B525379FA7003D3534 /* AudienceHitProcessorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceHitProcessorTests.swift; sourceTree = "<group>"; };
-		2E45B6B92537A071003D3534 /* MockNetworking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetworking.swift; sourceTree = "<group>"; };
 		2EBEE7702525A35400880E72 /* AEPAudience.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AEPAudience.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		2EBEE7792525A35400880E72 /* AEPAudienceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AEPAudienceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		2EBEE7902525A47800880E72 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		2EBEE7922525A47800880E72 /* AEPAudience.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AEPAudience.h; sourceTree = "<group>"; };
 		2EBEE7932525A47800880E72 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		2EBEE79D2526761700880E72 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		2EBEE7A12526763200880E72 /* Audience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audience.swift; sourceTree = "<group>"; };
 		2EBEE7BA2527C89E00880E72 /* AudienceConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceConstants.swift; sourceTree = "<group>"; };
 		2EBEE7BE252806B700880E72 /* Audience+PublicAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Audience+PublicAPI.swift"; sourceTree = "<group>"; };
-		2EBEE7C225282CD300880E72 /* AudienceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceTests.swift; sourceTree = "<group>"; };
-		2EBEE7C725282EC000880E72 /* TestableExtensionRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestableExtensionRuntime.swift; sourceTree = "<group>"; };
+		5C3342A08D743DB2F7B553F4 /* AEPCore.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPCore.xcframework; path = .deps/AEPCore.xcframework; sourceTree = "<group>"; };
+		67101AC1435DA30A7B6D399D /* AEPServices.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPServices.xcframework; path = .deps/AEPServices.xcframework; sourceTree = "<group>"; };
 		ACED0E1025C3505E00374DDF /* AudienceMigrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceMigrator.swift; sourceTree = "<group>"; };
-		ACED0E2F25C378E400374DDF /* MockDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockDataStore.swift; sourceTree = "<group>"; };
-		ACED0E3B25C383E400374DDF /* AudienceMigratorTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AudienceMigratorTests.swift; sourceTree = "<group>"; };
 		D669875A256ED422002DC65E /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		D669875E256ED43E002DC65E /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
-		D66FD48725C241130029CD02 /* AudienceSampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudienceSampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		D66FD48925C241130029CD02 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		D66FD48B25C241130029CD02 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		D66FD48D25C241130029CD02 /* AudienceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceView.swift; sourceTree = "<group>"; };
-		D66FD48F25C241160029CD02 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		D66FD49225C241160029CD02 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		D66FD49525C241160029CD02 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		D66FD49725C241160029CD02 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D6733D7F252B9B8500AE65A9 /* AudienceState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceState.swift; sourceTree = "<group>"; };
-		D6733D83252BCCB900AE65A9 /* AudienceStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceStateTests.swift; sourceTree = "<group>"; };
 		D6733E1E253777EC00AE65A9 /* Networking+Audience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Networking+Audience.swift"; sourceTree = "<group>"; };
 		D6733E282537843200AE65A9 /* URL+Audience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URL+Audience.swift"; sourceTree = "<group>"; };
 		D6733E98253A1C8200AE65A9 /* AudienceHitResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceHitResponse.swift; sourceTree = "<group>"; };
 		D6733ECB253E3A2600AE65A9 /* AudienceStuffObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceStuffObject.swift; sourceTree = "<group>"; };
-		D6733ECF253F3C8600AE65A9 /* MockHitQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockHitQueue.swift; sourceTree = "<group>"; };
-		D6DAC3742549CDD400BD81EB /* AudiencePublicAPITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudiencePublicAPITests.swift; sourceTree = "<group>"; };
-		D6DAC37F2549D1CC00BD81EB /* MockExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockExtension.swift; sourceTree = "<group>"; };
-		D6DAC3872549FC5B00BD81EB /* URL+AudienceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URL+AudienceTests.swift"; sourceTree = "<group>"; };
-		D6DAC3DC2551CFB200BD81EB /* AudienceManagerFunctionalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudienceManagerFunctionalTests.swift; sourceTree = "<group>"; };
-		D6DAC3E62553103B00BD81EB /* TestableNetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestableNetworkService.swift; sourceTree = "<group>"; };
-		D6DAC43F25538F3800BD81EB /* TestHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestHelpers.swift; sourceTree = "<group>"; };
+		E13DC4DE4ADB378CA571B8CE /* AEPRulesEngine.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPRulesEngine.xcframework; path = .deps/AEPRulesEngine.xcframework; sourceTree = "<group>"; };
+		F9F0AB9ABBC6947BBDD6E4EA /* AEPIdentity.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPIdentity.xcframework; path = .deps/AEPIdentity.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -132,21 +55,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		2EBEE7762525A35400880E72 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D66FD48425C241130029CD02 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				92D9D4B62BA4F5AC0005BCEF /* AEPAudience.framework in Frameworks */,
+				91CD5A40BDAFA2B6A807B3F2 /* AEPCore.xcframework in Frameworks */,
+				2897BB74EC95E8AF5CF6234F /* AEPServices.xcframework in Frameworks */,
+				9003D12F2DB776325DB529E3 /* AEPRulesEngine.xcframework in Frameworks */,
+				50DCE988C5C49876F38DCC90 /* AEPIdentity.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -159,7 +71,6 @@
 				D669875E256ED43E002DC65E /* Package.swift */,
 				D669875A256ED422002DC65E /* README.md */,
 				2EBEE7722525A35400880E72 /* AEPAudience */,
-				D66FD48825C241130029CD02 /* AudienceSampleApp */,
 				2EBEE7712525A35400880E72 /* Products */,
 				CEBDCEF550A14091A479F5C5 /* Frameworks */,
 			);
@@ -169,8 +80,6 @@
 			isa = PBXGroup;
 			children = (
 				2EBEE7702525A35400880E72 /* AEPAudience.framework */,
-				2EBEE7792525A35400880E72 /* AEPAudienceTests.xctest */,
-				D66FD48725C241130029CD02 /* AudienceSampleApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -180,25 +89,8 @@
 			children = (
 				2EBEE79C2525A48500880E72 /* Mocks */,
 				2EBEE7912525A47800880E72 /* Sources */,
-				2EBEE78E2525A47800880E72 /* Tests */,
 			);
 			path = AEPAudience;
-			sourceTree = "<group>";
-		};
-		2EBEE78E2525A47800880E72 /* Tests */ = {
-			isa = PBXGroup;
-			children = (
-				2EBEE7C625282EA400880E72 /* TestHelper */,
-				2EBEE7C225282CD300880E72 /* AudienceTests.swift */,
-				2EBEE7902525A47800880E72 /* Info.plist */,
-				2E45B6B525379FA7003D3534 /* AudienceHitProcessorTests.swift */,
-				D6733D83252BCCB900AE65A9 /* AudienceStateTests.swift */,
-				D6DAC3742549CDD400BD81EB /* AudiencePublicAPITests.swift */,
-				D6DAC3872549FC5B00BD81EB /* URL+AudienceTests.swift */,
-				ACED0E3B25C383E400374DDF /* AudienceMigratorTests.swift */,
-				D6DAC3DC2551CFB200BD81EB /* AudienceManagerFunctionalTests.swift */,
-			);
-			path = Tests;
 			sourceTree = "<group>";
 		};
 		2EBEE7912525A47800880E72 /* Sources */ = {
@@ -229,48 +121,15 @@
 			path = Mocks;
 			sourceTree = "<group>";
 		};
-		2EBEE7C625282EA400880E72 /* TestHelper */ = {
-			isa = PBXGroup;
-			children = (
-				ACED0E2F25C378E400374DDF /* MockDataStore.swift */,
-				2EBEE7C725282EC000880E72 /* TestableExtensionRuntime.swift */,
-				2E45B6B92537A071003D3534 /* MockNetworking.swift */,
-				D6733ECF253F3C8600AE65A9 /* MockHitQueue.swift */,
-				D6DAC37F2549D1CC00BD81EB /* MockExtension.swift */,
-				D6DAC3E62553103B00BD81EB /* TestableNetworkService.swift */,
-				D6DAC43F25538F3800BD81EB /* TestHelpers.swift */,
-			);
-			path = TestHelper;
-			sourceTree = "<group>";
-		};
 		CEBDCEF550A14091A479F5C5 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				2E0B4C04252BA10800ABBE57 /* AEPCore.framework */,
+				5C3342A08D743DB2F7B553F4 /* AEPCore.xcframework */,
+				67101AC1435DA30A7B6D399D /* AEPServices.xcframework */,
+				E13DC4DE4ADB378CA571B8CE /* AEPRulesEngine.xcframework */,
+				F9F0AB9ABBC6947BBDD6E4EA /* AEPIdentity.xcframework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		D66FD48825C241130029CD02 /* AudienceSampleApp */ = {
-			isa = PBXGroup;
-			children = (
-				D66FD48925C241130029CD02 /* AppDelegate.swift */,
-				D66FD48B25C241130029CD02 /* SceneDelegate.swift */,
-				D66FD48D25C241130029CD02 /* AudienceView.swift */,
-				D66FD48F25C241160029CD02 /* Assets.xcassets */,
-				D66FD49425C241160029CD02 /* LaunchScreen.storyboard */,
-				D66FD49725C241160029CD02 /* Info.plist */,
-				D66FD49125C241160029CD02 /* Preview Content */,
-			);
-			path = AudienceSampleApp;
-			sourceTree = "<group>";
-		};
-		D66FD49125C241160029CD02 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				D66FD49225C241160029CD02 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -306,46 +165,6 @@
 			productReference = 2EBEE7702525A35400880E72 /* AEPAudience.framework */;
 			productType = "com.apple.product-type.framework";
 		};
-		2EBEE7782525A35400880E72 /* AEPAudienceTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 2EBEE7872525A35400880E72 /* Build configuration list for PBXNativeTarget "AEPAudienceTests" */;
-			buildPhases = (
-				2EBEE7752525A35400880E72 /* Sources */,
-				2EBEE7762525A35400880E72 /* Frameworks */,
-				2EBEE7772525A35400880E72 /* Resources */,
-				926F33D12A2F347B00F12881 /* ShellScript */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				A1B2C3D42F0A000100AA0002 /* PBXTargetDependency */,
-			);
-			name = AEPAudienceTests;
-			productName = AEPAudienceTests;
-			productReference = 2EBEE7792525A35400880E72 /* AEPAudienceTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		D66FD48625C241130029CD02 /* AudienceSampleApp */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D66FD49825C241160029CD02 /* Build configuration list for PBXNativeTarget "AudienceSampleApp" */;
-			buildPhases = (
-				D66FD48325C241130029CD02 /* Sources */,
-				D66FD48425C241130029CD02 /* Frameworks */,
-				D66FD48525C241130029CD02 /* Resources */,
-				926F33D02A2F27F800F12881 /* ShellScript */,
-				92D9D4BA2BA4F5AD0005BCEF /* Embed Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				D6CD89F025C25FD800C9543A /* PBXTargetDependency */,
-				92D9D4B92BA4F5AC0005BCEF /* PBXTargetDependency */,
-			);
-			name = AudienceSampleApp;
-			productName = AudienceSampleApp;
-			productReference = D66FD48725C241130029CD02 /* AudienceSampleApp.app */;
-			productType = "com.apple.product-type.application";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -358,13 +177,6 @@
 				TargetAttributes = {
 					2EBEE76F2525A35300880E72 = {
 						CreatedOnToolsVersion = 12.0.1;
-					};
-					2EBEE7782525A35400880E72 = {
-						CreatedOnToolsVersion = 12.0.1;
-						LastSwiftMigration = 1200;
-					};
-					D66FD48625C241130029CD02 = {
-						CreatedOnToolsVersion = 12.3;
 					};
 				};
 			};
@@ -382,8 +194,6 @@
 			projectRoot = "";
 			targets = (
 				2EBEE76F2525A35300880E72 /* AEPAudience */,
-				2EBEE7782525A35400880E72 /* AEPAudienceTests */,
-				D66FD48625C241130029CD02 /* AudienceSampleApp */,
 			);
 		};
 /* End PBXProject section */
@@ -394,23 +204,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				D669875B256ED423002DC65E /* README.md in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		2EBEE7772525A35400880E72 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D66FD48525C241130029CD02 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D66FD49625C241160029CD02 /* LaunchScreen.storyboard in Resources */,
-				D66FD49325C241160029CD02 /* Preview Assets.xcassets in Resources */,
-				D66FD49025C241160029CD02 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -435,42 +228,6 @@
 			shellPath = /bin/sh;
 			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    swiftlint lint --config ${SRCROOT}/.swiftlint.yml AEPAudience/Sources\nelse\n    echo \"warning: SwiftLint is not installed, install it with brew install swiftlint\"\nfi\n";
 		};
-		926F33D02A2F27F800F12881 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    swiftlint lint --config ${SRCROOT}/.swiftlint.yml --lenient AudienceSampleApp\nelse\n    echo \"warning: SwiftLint is not installed, install it with brew install swiftlint\"\nfi\n";
-		};
-		926F33D12A2F347B00F12881 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n    swiftlint lint --config ${SRCROOT}/AEPAudience/Tests/TestHelper/.swiftlint.yml --lenient AEPAudience/Tests\nelse\n    echo \"warning: SwiftLint is not installed, install it with brew install swiftlint\"\nfi\n\n";
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -492,67 +249,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2EBEE7752525A35400880E72 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				ACED0E4325C383F300374DDF /* AudienceMigratorTests.swift in Sources */,
-				D6DAC44525538FA000BD81EB /* TestHelpers.swift in Sources */,
-				2EBEE7C825282EC000880E72 /* TestableExtensionRuntime.swift in Sources */,
-				2E45B6BA2537A071003D3534 /* MockNetworking.swift in Sources */,
-				D6DAC3E72553103C00BD81EB /* TestableNetworkService.swift in Sources */,
-				2E45B6B625379FA7003D3534 /* AudienceHitProcessorTests.swift in Sources */,
-				D65C46DF25437B4500998A2B /* MockHitQueue.swift in Sources */,
-				ACED0E3025C378E400374DDF /* MockDataStore.swift in Sources */,
-				D6DAC3DD2551CFB200BD81EB /* AudienceManagerFunctionalTests.swift in Sources */,
-				2EBEE7C325282CD300880E72 /* AudienceTests.swift in Sources */,
-				D6DAC3802549D1CC00BD81EB /* MockExtension.swift in Sources */,
-				D6DAC3882549FC5B00BD81EB /* URL+AudienceTests.swift in Sources */,
-				D6733D87252BCCC500AE65A9 /* AudienceStateTests.swift in Sources */,
-				D6DAC37A2549CEB200BD81EB /* AudiencePublicAPITests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D66FD48325C241130029CD02 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D66FD48A25C241130029CD02 /* AppDelegate.swift in Sources */,
-				D66FD48C25C241130029CD02 /* SceneDelegate.swift in Sources */,
-				D66FD48E25C241130029CD02 /* AudienceView.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		92D9D4B92BA4F5AC0005BCEF /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 2EBEE76F2525A35300880E72 /* AEPAudience */;
-			targetProxy = 92D9D4B82BA4F5AC0005BCEF /* PBXContainerItemProxy */;
-		};
-		A1B2C3D42F0A000100AA0002 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 2EBEE76F2525A35300880E72 /* AEPAudience */;
-			targetProxy = A1B2C3D42F0A000100AA0001 /* PBXContainerItemProxy */;
-		};
-		D6CD89F025C25FD800C9543A /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 2EBEE76F2525A35300880E72 /* AEPAudience */;
-			targetProxy = D6CD89EF25C25FD800C9543A /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		D66FD49425C241160029CD02 /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				D66FD49525C241160029CD02 /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		2EBEE7822525A35400880E72 /* Debug */ = {
@@ -735,101 +432,6 @@
 			};
 			name = Release;
 		};
-		2EBEE7882525A35400880E72 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				INFOPLIST_FILE = AEPAudience/Tests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = mh_bundle;
-				PRODUCT_BUNDLE_IDENTIFIER = Adobe.AEPAudienceTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		2EBEE7892525A35400880E72 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				INFOPLIST_FILE = AEPAudience/Tests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = mh_bundle;
-				PRODUCT_BUNDLE_IDENTIFIER = Adobe.AEPAudienceTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
-		D66FD49925C241160029CD02 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"AudienceSampleApp/Preview Content\"";
-				DEVELOPMENT_TEAM = "";
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = AudienceSampleApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MACH_O_TYPE = mh_execute;
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.AudienceSampleApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		D66FD49A25C241160029CD02 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"AudienceSampleApp/Preview Content\"";
-				DEVELOPMENT_TEAM = "";
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = AudienceSampleApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MACH_O_TYPE = mh_execute;
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.AudienceSampleApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -847,24 +449,6 @@
 			buildConfigurations = (
 				2EBEE7852525A35400880E72 /* Debug */,
 				2EBEE7862525A35400880E72 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		2EBEE7872525A35400880E72 /* Build configuration list for PBXNativeTarget "AEPAudienceTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				2EBEE7882525A35400880E72 /* Debug */,
-				2EBEE7892525A35400880E72 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D66FD49825C241160029CD02 /* Build configuration list for PBXNativeTarget "AudienceSampleApp" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D66FD49925C241160029CD02 /* Debug */,
-				D66FD49A25C241160029CD02 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
