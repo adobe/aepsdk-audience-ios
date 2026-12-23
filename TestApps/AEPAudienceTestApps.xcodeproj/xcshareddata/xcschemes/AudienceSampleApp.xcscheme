@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1510"
+   LastUpgradeVersion = "1600"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "D66FD48625C241130029CD02"
+               BlueprintIdentifier = "C10BCD10CCFF7E6E59ECD152"
                BuildableName = "AudienceSampleApp.app"
                BlueprintName = "AudienceSampleApp"
-               ReferencedContainer = "container:AEPAudience.xcodeproj">
+               ReferencedContainer = "container:AEPAudienceTestApps.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -27,6 +27,15 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "C10BCD10CCFF7E6E59ECD152"
+            BuildableName = "AudienceSampleApp.app"
+            BlueprintName = "AudienceSampleApp"
+            ReferencedContainer = "container:AEPAudienceTestApps.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
       <Testables>
       </Testables>
    </TestAction>
@@ -44,10 +53,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "D66FD48625C241130029CD02"
+            BlueprintIdentifier = "C10BCD10CCFF7E6E59ECD152"
             BuildableName = "AudienceSampleApp.app"
             BlueprintName = "AudienceSampleApp"
-            ReferencedContainer = "container:AEPAudience.xcodeproj">
+            ReferencedContainer = "container:AEPAudienceTestApps.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -61,10 +70,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "D66FD48625C241130029CD02"
+            BlueprintIdentifier = "C10BCD10CCFF7E6E59ECD152"
             BuildableName = "AudienceSampleApp.app"
             BlueprintName = "AudienceSampleApp"
-            ReferencedContainer = "container:AEPAudience.xcodeproj">
+            ReferencedContainer = "container:AEPAudienceTestApps.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

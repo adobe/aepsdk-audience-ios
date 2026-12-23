@@ -29,16 +29,6 @@
       shouldUseLaunchSchemeArgsEnv = "YES"
       codeCoverageEnabled = "YES">
       <Testables>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "2EBEE7782525A35400880E72"
-               BuildableName = "AEPAudienceTests.xctest"
-               BlueprintName = "AEPAudienceTests"
-               ReferencedContainer = "container:AEPAudience.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
